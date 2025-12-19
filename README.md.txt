@@ -1,6 +1,6 @@
-# Sales Analysis Report – Power BI
+# Sales Analysis Report – Power BI ( Haldyn Heinz - a glassmaking compnay)
 
-This repository contains a comprehensive **Sales Analysis dashboard built using Power BI**, supported by **SQL and Python scripts** that demonstrate an end-to-end data analytics workflow.
+This repository contains a comprehensive Sales Analysis dashboard built using Power BI, supported by SQL and Python scripts that demonstrate an end-to-end data analytics workflow.
 
 The project analyzes sales, profit, time trends, and customer performance using the Superstore dataset.
 
@@ -61,6 +61,7 @@ A lightweight data preparation script that:
 - Exports a clean CSV file
 
 This demonstrates how Python can be used for repeatable preprocessing before loading data into Power BI or a database.
+
 
 
 
